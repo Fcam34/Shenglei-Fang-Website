@@ -9,7 +9,7 @@ publication_types:
   - paper-conference
 publication:
   name: International Conference on Machine Learning
-  short_name: "[ICML 2026 · OpenReview](https://openreview.net/forum?id=L8a9GRfoly)"
+  short_name: "[ICML 2026 · PMLR](https://proceedings.mlr.press/v306/fang26p.html)"
 abstract: >
   This work explores a renormalisation-inspired state-space approach to
   scale-invariant sequence modelling. Dynamic Fractal Mamba treats learned
@@ -42,6 +42,6 @@ flow implemented through a Mamba-style state-space model.
 - Fractal and multiscale dynamics
 - Renormalisation-inspired neural architectures
 
-[Read the paper on OpenReview](https://openreview.net/forum?id=L8a9GRfoly)
+[Read the official proceedings paper](https://proceedings.mlr.press/v306/fang26p.html)
 
 [Code on GitHub](https://github.com/Fcam34/Dynamic-Fractal-Mamba)

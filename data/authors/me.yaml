@@ -28,6 +28,9 @@ links:
   - icon: brands/github
     url: https://github.com/Fcam34
     label: GitHub
+  - icon: hero/academic-cap
+    url: https://scholar.google.com/citations?hl=zh-CN&user=_41CUswAAAAJ
+    label: Google Scholar
 
 interests:
   - AI for Science

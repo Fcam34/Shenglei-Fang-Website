@@ -11,6 +11,9 @@
     <h1 class="academic-profile__name">{{ $author.name.display }}</h1>
     <p class="academic-profile__role">{{ $author.role }}</p>
     <div class="academic-profile__bio">{{ .wcPage.RenderString (dict "display" "block") $author.bio }}</div>
+    {{ range where $author.links "label" "Google Scholar" }}
+      <p class="academic-profile__scholar"><a href="{{ .url }}">{{ .label }}</a></p>
+    {{ end }}
     <ul class="academic-profile__cv" id="cv" aria-label="CV downloads">
       {{ range $content.cv }}
         <li><a href="{{ .url | relURL }}" lang="{{ .lang }}" hreflang="{{ .lang }}">{{ .label }}</a></li>

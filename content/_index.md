@@ -64,7 +64,7 @@ sections:
           description: A geometry-informed Transformer that represents tokens as base-fiber pairs with learned transport and curvature-aware attention. Evaluated on single-cell and spatial transcriptomics as well as 3D point-cloud classification.
           icon: hero/cube-transparent
           gradient: from-indigo-500 to-violet-500
-          url: https://openreview.net/forum?id=nQ4iLQtsCF
+          url: https://proceedings.mlr.press/v306/fang26q.html
           cta:
             text: Code on GitHub
             url: https://github.com/Fcam34/Vector-Bundle-Attention
@@ -77,7 +77,7 @@ sections:
           description: A fractal geometry-inspired multiscale state-space model with shared recursive dynamics across resolutions, designed for robust zero-shot scale generalisation in sequences, spatial omics, and pathology.
           icon: hero/arrows-pointing-out
           gradient: from-blue-500 to-cyan-500
-          url: https://openreview.net/forum?id=L8a9GRfoly
+          url: https://proceedings.mlr.press/v306/fang26p.html
           cta:
             text: Code on GitHub
             url: https://github.com/Fcam34/Dynamic-Fractal-Mamba
@@ -158,7 +158,9 @@ sections:
         and long-sequence modelling. If you work on related questions, I’d be
         happy to exchange ideas or discuss potential collaborations.
 
-        [FangS4@cardiff.ac.uk](mailto:FangS4@cardiff.ac.uk) · [GitHub](https://github.com/Fcam34)
+        [FangS4@cardiff.ac.uk](mailto:FangS4@cardiff.ac.uk) ·
+        [GitHub](https://github.com/Fcam34) ·
+        [Google Scholar](https://scholar.google.com/citations?hl=zh-CN&user=_41CUswAAAAJ)
     design:
       spacing:
         padding: ['3.5rem', '1.25rem', '3.5rem', '1.25rem']

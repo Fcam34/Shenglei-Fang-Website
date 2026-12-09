@@ -9,7 +9,7 @@ publication_types:
   - paper-conference
 publication:
   name: International Conference on Machine Learning
-  short_name: "[ICML 2026 · OpenReview](https://openreview.net/forum?id=nQ4iLQtsCF)"
+  short_name: "[ICML 2026 · PMLR](https://proceedings.mlr.press/v306/fang26q.html)"
 abstract: >
   Vector Bundle Attention redefines attention as an intrinsic geometric
   operator. Each token combines a base-manifold coordinate with a fibre feature,
@@ -46,6 +46,6 @@ align local feature frames before computing attention.
 The accompanying analysis studies invariance, perturbation stability, and the
 behaviour of the learned transport mechanism.
 
-[Read the paper on OpenReview](https://openreview.net/forum?id=nQ4iLQtsCF)
+[Read the official proceedings paper](https://proceedings.mlr.press/v306/fang26q.html)
 
 [Code on GitHub](https://github.com/Fcam34/Vector-Bundle-Attention)
