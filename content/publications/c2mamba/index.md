@@ -1,6 +1,8 @@
 ---
 title: "C2Mamba: Cross-Timescale Consistent State-Space Models for Long-Sequence Modeling"
 date: 2026-12-09
+authors:
+  - me
 publication_types:
   - paper-conference
 publication:
