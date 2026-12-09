@@ -103,9 +103,28 @@ body {
 .academic-history__list li {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
   gap: 0.4rem 1.5rem;
   padding-block: 0.9rem;
   border-top: 1px solid #cbd5e1;
+}
+
+.academic-history__entry {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.academic-history__logo {
+  flex: 0 0 auto;
+  display: block;
+  width: clamp(4.25rem, 9vw, 6rem);
+  height: 3.5rem;
+  padding: 0.38rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.4rem;
+  background: #fff;
+  object-fit: contain;
 }
 
 .academic-history__list h3 {

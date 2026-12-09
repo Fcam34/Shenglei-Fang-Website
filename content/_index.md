@@ -153,6 +153,11 @@ sections:
     content:
       title: Contact
       text: >
+        I develop machine learning methods for biology and medicine, with a
+        focus on medical imaging, single-cell and spatial transcriptomics,
+        and long-sequence modelling. If you work on related questions, I’d be
+        happy to exchange ideas or discuss potential collaborations.
+
         [FangS4@cardiff.ac.uk](mailto:FangS4@cardiff.ac.uk) · [GitHub](https://github.com/Fcam34)
     design:
       spacing:

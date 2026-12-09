@@ -5,9 +5,19 @@
   <ul class="academic-history__list">
     {{ range index $author $content.records }}
       <li>
-        <div>
-          <h3>{{ .degree | default .role }}</h3>
-          <p>{{ .institution | default .org }}</p>
+        <div class="academic-history__entry">
+          {{ with .logo }}
+            {{ with resources.Get (printf "media/organisations/%s" .) }}
+              <img class="academic-history__logo" src="{{ .RelPermalink }}" alt=""
+                width="{{ .Width }}" height="{{ .Height }}" loading="lazy" decoding="async">
+            {{ else }}
+              {{ errorf "Missing academic history logo %q" . }}
+            {{ end }}
+          {{ end }}
+          <div>
+            <h3>{{ .degree | default .role }}</h3>
+            <p>{{ .institution | default .org }}</p>
+          </div>
         </div>
         <p class="academic-history__dates">
           <time datetime="{{ .start | time.Format "2006-01" }}">{{ .start | time.Format "Jan 2006" }}</time>

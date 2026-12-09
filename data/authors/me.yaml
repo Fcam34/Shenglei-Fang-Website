@@ -39,30 +39,36 @@ interests:
 education:
   - degree: PhD in Artificial Intelligence
     institution: Cardiff University
+    logo: cardiff-university.png
     start: 2022-10-01
 
   - degree: MSc in Data Science and Analytics
     institution: Cardiff University
+    logo: cardiff-university.png
     start: 2019-09-01
     end: 2021-03-01
 
   - degree: BSc in Information and Computing Science
     institution: Shanghai Maritime University
+    logo: shanghai-maritime-university.png
     start: 2013-09-01
     end: 2017-06-30
 
 experience:
   - role: Data Analyst
     org: 58.com (Real Estate Division)
+    logo: 58-com.png
     start: 2021-09-01
     end: 2022-10-01
 
   - role: Data Team Lead
     org: Zhangmen Education
+    logo: zhangmen-education.png
     start: 2020-10-01
     end: 2021-09-01
 
   - role: Data Analyst
     org: Zhangmen Education
+    logo: zhangmen-education.png
     start: 2017-09-01
     end: 2019-06-30
