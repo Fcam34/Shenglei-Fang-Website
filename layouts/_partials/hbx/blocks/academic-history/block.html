@@ -1,0 +1,24 @@
+{{ $content := .wcBlock.content }}
+{{ $author := index hugo.Data.authors $content.author }}
+<div class="academic-history">
+  <h2>{{ $content.title }}</h2>
+  <ul class="academic-history__list">
+    {{ range index $author $content.records }}
+      <li>
+        <div>
+          <h3>{{ .degree | default .role }}</h3>
+          <p>{{ .institution | default .org }}</p>
+        </div>
+        <p class="academic-history__dates">
+          <time datetime="{{ .start | time.Format "2006-01" }}">{{ .start | time.Format "Jan 2006" }}</time>
+          <span aria-hidden="true">–</span>
+          {{ with .end }}
+            <time datetime="{{ . | time.Format "2006-01" }}">{{ . | time.Format "Jan 2006" }}</time>
+          {{ else }}
+            Present
+          {{ end }}
+        </p>
+      </li>
+    {{ end }}
+  </ul>
+</div>

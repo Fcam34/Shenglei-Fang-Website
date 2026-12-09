@@ -1,0 +1,20 @@
+{{ $content := .wcBlock.content }}
+{{ $author := index hugo.Data.authors $content.author }}
+<div class="academic-profile">
+  {{ with resources.Get (printf "media/authors/%s.jpg" $content.author) }}
+    {{ $portrait := .Fill "576x720 Center webp" }}
+    <img class="academic-profile__photo" src="{{ $portrait.RelPermalink }}"
+      alt="Portrait of {{ $author.name.display }}" width="{{ $portrait.Width }}" height="{{ $portrait.Height }}"
+      fetchpriority="high">
+  {{ end }}
+  <div>
+    <h1 class="academic-profile__name">{{ $author.name.display }}</h1>
+    <p class="academic-profile__role">{{ $author.role }}</p>
+    <div class="academic-profile__bio">{{ .wcPage.RenderString (dict "display" "block") $author.bio }}</div>
+    <ul class="academic-profile__cv" id="cv" aria-label="CV downloads">
+      {{ range $content.cv }}
+        <li><a href="{{ .url | relURL }}" lang="{{ .lang }}" hreflang="{{ .lang }}">{{ .label }}</a></li>
+      {{ end }}
+    </ul>
+  </div>
+</div>

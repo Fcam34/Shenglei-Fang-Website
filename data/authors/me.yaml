@@ -10,13 +10,12 @@ name:
 
 role: PhD Researcher in Artificial Intelligence
 
-bio: >
-  I am a PhD researcher at Cardiff University, working under the
-  supervision of Dr You Zhou and Dr Xianfang Sun. My primary research interest
-  lies in AI for Science - leveraging machine learning to solve complex medical
-  and biological challenges. My current work spans two main areas: developing
-  diagnostic tools for fatty liver disease using ultrasound and clinical data,
-  and advancing AI methods for single-cell and spatial transcriptomics.
+bio: |
+  I am a PhD researcher at Cardiff University, supervised by Dr You Zhou and Dr Xianfang Sun. I develop machine learning methods for biology and medicine, with a focus on medical imaging, single-cell and spatial transcriptomics, and long-sequence modelling.
+
+  I published two first-author papers at **ICML 2026**, on vector bundle attention and scale-invariant sequence modelling. My first-author paper on C2Mamba was accepted at **AAAI 2027**.
+
+  I have served as a reviewer for **ICML 2026** (Silver Reviewer), **NeurIPS 2026**, **AAAI 2027**, and **ICLR 2027**.
 
 affiliations:
   - name: Cardiff University

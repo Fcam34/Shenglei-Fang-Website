@@ -6,68 +6,37 @@ seo:
   title: Shenglei Fang — PhD Researcher in AI
 
 sections:
-  - block: resume-biography
+  - block: academic-profile
     id: about
     content:
-      username: me
-    design:
-      show_status: false
-      spacing:
-        padding: ['0', '0', '0', '0']
-      banner:
-        filename: kalen-emsley-Bkci_8qcdvQ-unsplash.jpg
-      biography:
-        style: 'text-align: center; font-size: 0.92em; max-width: 780px;'
-      avatar:
-        size: large
-        shape: rounded
-
-  - block: markdown
-    id: cv
-    content:
-      text: '[Download English CV (PDF)](uploads/resume.pdf) [下载中文简历 (PDF)](uploads/resume-zh.pdf)'
+      author: me
+      cv:
+        - label: English CV (PDF)
+          url: uploads/resume.pdf
+          lang: en
+        - label: 中文简历 (PDF)
+          url: uploads/resume-zh.pdf
+          lang: zh-Hans
     design:
       spacing:
-        padding: ['1.25rem', '0', '4rem', '0']
+        padding: ['3.5rem', '1.25rem', '3.5rem', '1.25rem']
 
-  - block: focus-areas
-    id: research
+  - block: content-collection
+    id: publications
     content:
-      title: Research
-      subtitle: AI for medical and biological discovery
-      text: I develop machine learning methods that connect principled model design with clinically and biologically meaningful applications.
-      items:
-        - name: Medical AI & Multimodal Diagnosis
-          description: Learning from ultrasound, medical images, biomarkers, and clinical records to support noninvasive diagnosis and robust disease prediction.
-          icon: hero/heart
-          gradient: from-rose-500 to-orange-500
-          status: active
-          topics:
-            - Medical Imaging
-            - Multimodal Learning
-            - Clinical AI
-
-        - name: Single-cell & Spatial Transcriptomics
-          description: Foundation and representation-learning models for cell annotation, novel cell discovery, and spatial tissue-domain analysis.
-          icon: hero/beaker
-          gradient: from-emerald-500 to-cyan-500
-          status: active
-          topics:
-            - Single-cell RNA-seq
-            - Spatial Omics
-            - Foundation Models
-
-        - name: Geometric & Scale-aware Learning
-          description: Attention and state-space architectures whose inductive biases respect geometry, transport, and multiscale structure.
-          icon: hero/cube-transparent
-          gradient: from-indigo-500 to-blue-500
-          status: active
-          topics:
-            - Vector Bundles
-            - Mamba
-            - Scale Invariance
+      title: Selected Publications
+      count: 10
+      filters:
+        folders:
+          - publications
+      sort_by: Date
+      sort_ascending: false
+      archive:
+        enable: false
     design:
-      layout: cards
+      view: citation
+      spacing:
+        padding: ['3.5rem', '1.25rem', '3.5rem', '1.25rem']
       background:
         color:
           light: '#f8fafc'
@@ -77,8 +46,6 @@ sections:
     id: projects
     content:
       title: Research Projects
-      subtitle: Selected work across AI methodology and applications
-      text: My recent projects combine geometric learning, state-space models, medical AI, and computational biology.
       items:
         - name: C2Mamba
           description: A selective state-space model for long sequences that shares continuous-time dynamics across several timescales. Evaluated on whole-slide pathology classification and long-term time-series forecasting.
@@ -157,49 +124,39 @@ sections:
     design:
       layout: cards
 
-  - block: content-collection
-    id: publications
+  - block: academic-history
+    id: education
     content:
-      title: Selected Publications
-      count: 10
-      filters:
-        folders:
-          - publications
-      sort_by: Date
-      sort_ascending: false
-      archive:
-        enable: false
+      title: Education
+      author: me
+      records: education
     design:
-      view: citation
       spacing:
-        padding: ['6rem', '0', '6rem', '0']
-
-  - block: resume-experience
-    id: experience
-    content:
-      title: Education & Experience
-      username: me
-    design:
-      date_format: January 2006
-      is_education_first: true
+        padding: ['3.5rem', '1.25rem', '3.5rem', '1.25rem']
       background:
         color:
           light: '#f8fafc'
           dark: '#0f172a'
 
+  - block: academic-history
+    id: experience
+    content:
+      title: Work Experience
+      author: me
+      records: experience
+    design:
+      spacing:
+        padding: ['3.5rem', '1.25rem', '3.5rem', '1.25rem']
+
   - block: markdown
     id: contact
     content:
-      title: Get in touch
+      title: Contact
       text: >
-        I am always happy to discuss AI for Science, medical AI, single-cell
-        and spatial transcriptomics, geometric learning, state-space models,
-        and research collaborations.
-
-        [Email me](mailto:FangS4@cardiff.ac.uk) · [GitHub](https://github.com/Fcam34)
+        [FangS4@cardiff.ac.uk](mailto:FangS4@cardiff.ac.uk) · [GitHub](https://github.com/Fcam34)
     design:
       spacing:
-        padding: ['5rem', '1.5rem', '6rem', '1.5rem']
+        padding: ['3.5rem', '1.25rem', '3.5rem', '1.25rem']
       background:
         color:
           light: '#eff6ff'

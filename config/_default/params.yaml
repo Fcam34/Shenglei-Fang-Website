@@ -60,7 +60,7 @@ hugoblox:
   # ────────────────────────────────────────────────────────────────────────────
   typography:
     # Theme pack: name from data/fonts/
-    pack: "academic"
+    pack: "system"
 
   # ────────────────────────────────────────────────────────────────────────────
   # LAYOUT
@@ -93,7 +93,7 @@ hugoblox:
     language_switcher: false
     # Call-to-action button
     cta:
-      enable: true
+      enable: false
       text: "Email me"
       url: "mailto:FangS4@cardiff.ac.uk"
 
