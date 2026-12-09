@@ -47,3 +47,5 @@ The accompanying analysis studies invariance, perturbation stability, and the
 behaviour of the learned transport mechanism.
 
 [Read the paper on OpenReview](https://openreview.net/forum?id=nQ4iLQtsCF)
+
+[Code on GitHub](https://github.com/Fcam34/Vector-Bundle-Attention)

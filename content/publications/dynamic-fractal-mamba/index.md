@@ -43,3 +43,5 @@ flow implemented through a Mamba-style state-space model.
 - Renormalisation-inspired neural architectures
 
 [Read the paper on OpenReview](https://openreview.net/forum?id=L8a9GRfoly)
+
+[Code on GitHub](https://github.com/Fcam34/Dynamic-Fractal-Mamba)

@@ -11,7 +11,7 @@ name:
 role: PhD Researcher in Artificial Intelligence
 
 bio: >
-  I am a fourth-year PhD researcher at Cardiff University, working under the
+  I am a PhD researcher at Cardiff University, working under the
   supervision of Dr You Zhou and Dr Xianfang Sun. My primary research interest
   lies in AI for Science - leveraging machine learning to solve complex medical
   and biological challenges. My current work spans two main areas: developing
@@ -41,30 +41,29 @@ education:
   - degree: PhD in Artificial Intelligence
     institution: Cardiff University
     start: 2022-10-01
-    end: 2026-12-31
 
   - degree: MSc in Data Science and Analytics
     institution: Cardiff University
     start: 2019-09-01
     end: 2021-03-01
 
-  - degree: BSc in Computing Science
+  - degree: BSc in Information and Computing Science
     institution: Shanghai Maritime University
     start: 2013-09-01
     end: 2017-06-30
 
 experience:
   - role: Data Analyst
-    org: 58.com
+    org: 58.com (Real Estate Division)
     start: 2021-09-01
     end: 2022-10-01
 
-  - role: Data Analyst
+  - role: Data Team Lead
     org: Zhangmen Education
-    start: 2020-09-01
+    start: 2020-10-01
     end: 2021-09-01
 
   - role: Data Analyst
     org: Zhangmen Education
     start: 2017-09-01
-    end: 2019-08-31
+    end: 2019-06-30

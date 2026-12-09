@@ -10,13 +10,10 @@ sections:
     id: about
     content:
       username: me
-      button:
-        text: Download CV
-        url: uploads/resume.pdf
     design:
       show_status: false
       spacing:
-        padding: ['0', '0', '5rem', '0']
+        padding: ['0', '0', '0', '0']
       banner:
         filename: kalen-emsley-Bkci_8qcdvQ-unsplash.jpg
       biography:
@@ -24,6 +21,14 @@ sections:
       avatar:
         size: large
         shape: rounded
+
+  - block: markdown
+    id: cv
+    content:
+      text: '[Download English CV (PDF)](uploads/resume.pdf) [下载中文简历 (PDF)](uploads/resume-zh.pdf)'
+    design:
+      spacing:
+        padding: ['1.25rem', '0', '4rem', '0']
 
   - block: focus-areas
     id: research
@@ -75,11 +80,27 @@ sections:
       subtitle: Selected work across AI methodology and applications
       text: My recent projects combine geometric learning, state-space models, medical AI, and computational biology.
       items:
+        - name: C2Mamba
+          description: A selective state-space model for long sequences that shares continuous-time dynamics across several timescales. Evaluated on whole-slide pathology classification and long-term time-series forecasting.
+          icon: hero/arrows-pointing-out
+          gradient: from-indigo-500 to-blue-500
+          url: publications/c2mamba/
+          cta:
+            text: Code on GitHub
+            url: https://github.com/Fcam34/C2Mamba
+          topics:
+            - Accepted at AAAI 2027
+            - State Space Models
+            - Long Sequences
+
         - name: Vector Bundle Attention (VBA)
           description: A geometry-informed Transformer that represents tokens as base-fiber pairs with learned transport and curvature-aware attention. Evaluated on single-cell and spatial transcriptomics as well as 3D point-cloud classification.
           icon: hero/cube-transparent
           gradient: from-indigo-500 to-violet-500
           url: https://openreview.net/forum?id=nQ4iLQtsCF
+          cta:
+            text: Code on GitHub
+            url: https://github.com/Fcam34/Vector-Bundle-Attention
           topics:
             - ICML 2026
             - Geometric Attention
@@ -90,6 +111,9 @@ sections:
           icon: hero/arrows-pointing-out
           gradient: from-blue-500 to-cyan-500
           url: https://openreview.net/forum?id=L8a9GRfoly
+          cta:
+            text: Code on GitHub
+            url: https://github.com/Fcam34/Dynamic-Fractal-Mamba
           topics:
             - ICML 2026
             - State Space Models
@@ -137,7 +161,6 @@ sections:
     id: publications
     content:
       title: Selected Publications
-      text: Two papers presented at the International Conference on Machine Learning (ICML 2026).
       count: 10
       filters:
         folders:
