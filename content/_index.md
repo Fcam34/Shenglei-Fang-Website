@@ -25,7 +25,6 @@ sections:
     id: publications
     content:
       title: Selected Publications
-      text: 'A new paper was accepted at **ICLR 2027**. [View on OpenReview](https://openreview.net/forum?id=xUxa60BiCG).'
       count: 10
       filters:
         folders:
@@ -48,11 +47,15 @@ sections:
     content:
       title: Research Projects
       items:
-        - name: ICLR 2027 Paper
-          description: Accepted at the International Conference on Learning Representations (ICLR 2027).
+        - name: SLiK
+          description: A sequence modelling approach based on learned Sturm–Liouville spectral geometry.
           icon: hero/document-text
           gradient: from-violet-500 to-indigo-500
           url: https://openreview.net/forum?id=xUxa60BiCG
+          topics:
+            - Accepted at ICLR 2027
+            - Spectral Geometry
+            - Sequence Modelling
 
         - name: C2Mamba
           description: A selective state-space model for long sequences that shares continuous-time dynamics across several timescales. Evaluated on whole-slide pathology classification and long-term time-series forecasting.
