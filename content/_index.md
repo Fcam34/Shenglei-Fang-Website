@@ -106,7 +106,7 @@ sections:
             - Multimodal Diagnosis
 
         - name: scSEEK
-          description: A self-supervised expert-embedding foundation model for single-cell RNA-seq, integrating Bio-MoE, multi-head latent attention, and reinforcement-tuned biological knowledge across 599,000 cells.
+          description: A self-supervised model trained on 159 million cells for single-cell RNA-seq analysis. It combines a biologically informed mixture of experts, multi-head latent attention, and reinforcement learning to identify cell types and predict responses to perturbations.
           icon: hero/sparkles
           gradient: from-emerald-500 to-teal-500
           topics:
